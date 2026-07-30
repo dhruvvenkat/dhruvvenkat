@@ -8,7 +8,9 @@ i love working with hardware-adjacent stuff (firmware, operating systems/Linux, 
 
 website: https://dhruvvenkat.com
 
-x: x.com/wakeupitsdhruv
+x: https://x.com/wakeupitsdhruv
+
+linkedin: https://www.linkedin.com/in/dhruv-venkat/
 
 email: dvenkat@uwaterloo.ca
 
