@@ -1,6 +1,6 @@
 hi i'm dhruv
 
-computer engineering '29 @ uwaterloo
+computer engineering @ uwaterloo
 
 i love working with low-level stuff and large-scale distributed systems
 
