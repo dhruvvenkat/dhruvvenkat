@@ -2,7 +2,7 @@ hi i'm dhruv
 
 computer engineering @ uwaterloo
 
-i love working with low-level stuff and large-scale distributed systems
+i like systems programming
 
 **i am currently seeking internship opportunities for Jan 2028** - feel free to reach out if there's a fit!
 
